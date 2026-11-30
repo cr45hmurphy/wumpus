@@ -1,0 +1,18 @@
+Title: Example Pancakes
+Description: Fluffy weekend pancakes.
+Servings: 4
+Prep: 10 minutes
+Cook: 15 minutes
+
+Ingredients:
+- 1 1/2 cups all-purpose flour
+- 3 1/2 tsp baking powder
+- 1 tbsp sugar
+- 1 1/4 cups milk
+- 1 egg
+- 3 tbsp melted butter
+
+Instructions:
+1. Whisk the dry ingredients together.
+2. Add milk, egg and butter; stir until just combined.
+3. Cook 1/4 cup scoops on a hot greased griddle until golden on both sides.
