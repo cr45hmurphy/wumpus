@@ -50,6 +50,10 @@ li = lambda items: "\n".join(f"      <li>{e(i)}</li>" for i in items)
 facts = " · ".join(
     f"{l}: {e(meta[k])}" for k, l in [("servings", "Serves"), ("prep", "Prep"), ("cook", "Cook")] if k in meta
 )
+instr = (
+    "    <h2>Instructions</h2>\n    <ol>\n" + li(sections["instructions"]) + "\n    </ol>\n"
+    if sections["instructions"] else ""
+)
 page = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -63,17 +67,13 @@ page = f"""<!doctype html>
 <body>
   <article itemscope itemtype="https://schema.org/Recipe">
     <h1 itemprop="name">{e(title)}</h1>
-    <p itemprop="description">{e(meta.get('description', ''))}</p>
+    {f'<p itemprop="description">{e(meta["description"])}</p>' if meta.get('description') else ''}
     <p>{facts}</p>
     <h2>Ingredients</h2>
     <ul>
 {li(sections['ingredients'])}
     </ul>
-    <h2>Instructions</h2>
-    <ol>
-{li(sections['instructions'])}
-    </ol>
-  </article>
+{instr}  </article>
 </body>
 </html>
 """
